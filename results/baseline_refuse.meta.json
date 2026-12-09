@@ -1,0 +1,9 @@
+{
+  "model": "baseline:refuse",
+  "question_set": "questions_v1.jsonl",
+  "question_set_sha256": "4fc23bfad6aadab66ae6ed18b4f65dc3cdfc6caeb5414ac4775952af73586efc",
+  "system_prompt": null,
+  "max_tokens": 512,
+  "harness_version": "0.1.0",
+  "started_at": "2026-12-04T10:32:37+00:00"
+}
